@@ -8,7 +8,7 @@ void shell_sort(int* const arr, std::size_t size) {
         for (int i = step ; i < size; i++) {
             int j = i;
             int x = arr[j];
-            while (i >= step && x < arr[j - step]) {
+            while (j >= step && x < arr[j - step]) {
                 arr[j] = arr[j - step];
                 j -= step;
             }

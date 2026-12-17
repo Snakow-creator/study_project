@@ -4,6 +4,7 @@
 
 namespace biv {
 void odd_even_sort(int* const arr, std::size_t size) {
+    if (size == 0) return;
     bool swapped;
     do
     {
