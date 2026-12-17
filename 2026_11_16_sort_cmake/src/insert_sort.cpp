@@ -20,7 +20,6 @@ void binary_insert_sort(int* const arr, std::size_t size) {
         std::size_t left = 0;
         std::size_t right = i;
 
-        // Ищем позицию после всех элементов, равных x.
         while (left < right) {
             std::size_t mid = left + (right - left) / 2;
             if (arr[mid] <= x) {
