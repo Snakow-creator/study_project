@@ -9,8 +9,14 @@ set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/lib")
 set(CMAKE_LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/lib")
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bin")
 
+set(SORT_LIB_NAME "MySorting")
+
 add_subdirectory(src)
 add_executable(sort_test test/main.cpp)
 target_link_libraries(sort_test PRIVATE MySorting)
+
+enable_testing()
+add_test(NAME sort_test COMMAND sort_test)
+
 
 
