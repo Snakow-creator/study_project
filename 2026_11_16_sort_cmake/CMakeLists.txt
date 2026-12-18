@@ -13,7 +13,7 @@ set(SORT_LIB_NAME "MySorting")
 
 add_subdirectory(src)
 add_executable(sort_test test/main.cpp)
-target_link_libraries(sort_test PRIVATE MySorting)
+target_link_libraries(sort_test PRIVATE $(SORT_LIB_NAME))
 
 enable_testing()
 add_test(NAME sort_test COMMAND sort_test)
